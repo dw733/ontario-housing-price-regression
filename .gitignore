@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+data/data_on.csv
+data/cleaned_ontario_sold.csv
+results/private/

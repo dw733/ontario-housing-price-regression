@@ -1,0 +1,1 @@
+The 480 records in demo_housing.csv are deterministic synthetic fixtures. Area labels, properties and prices are invented for software verification. They do not describe an Ontario market sample. The original coursework CSV was not available in the repository or recovered saved files.
