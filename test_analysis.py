@@ -7,6 +7,14 @@ import pandas as pd
 spec=importlib.util.spec_from_file_location("housing_analysis",Path(__file__).with_name("analysis.py"))
 h=importlib.util.module_from_spec(spec);spec.loader.exec_module(h)
 class HousingTests(unittest.TestCase):
+    def test_demo_bytes_match_the_published_evidence(self):
+        import hashlib
+        import json
+        root = Path(__file__).parent
+        digest = hashlib.sha256((root / 'data/demo_housing.csv').read_bytes()).hexdigest()
+        evidence = json.loads((root / 'results/demo/evidence.json').read_text())
+        self.assertEqual(digest, evidence['source']['sha256'])
+
     def setUp(self):self.raw=pd.read_csv(Path(__file__).parent/"data/demo_housing.csv")
     def test_answer_derived_columns_never_enter_the_features(self):
         raw=self.raw.assign(zolo_estimate=self.raw.price,price_per_sqft=self.raw.price/self.raw.sqft,future_sale_price=self.raw.price)
