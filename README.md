@@ -1,6 +1,6 @@
 # When Should a Price Estimate Ask for Review?
 
-Coursework-based learning project with assisted development. I’m continuing to review the revised implementation while learning and applying leakage prevention, feature selection and regression evaluation.
+Coursework-based learning project developed with help from AI coding agents. I’m continuing to review the revised implementation while learning and applying leakage prevention, feature selection and regression evaluation.
 
 [![Project checks](https://github.com/dw733/ontario-housing-price-regression/actions/workflows/tests.yml/badge.svg)](https://github.com/dw733/ontario-housing-price-regression/actions/workflows/tests.yml)
 
