@@ -1,8 +1,10 @@
 # When Should a Price Estimate Ask for Review?
 
+Coursework-based learning project with assisted development. I’m continuing to review the revised implementation while learning and applying leakage prevention, feature selection and regression evaluation.
+
 [![Project checks](https://github.com/dw733/ontario-housing-price-regression/actions/workflows/tests.yml/badge.svg)](https://github.com/dw733/ontario-housing-price-regression/actions/workflows/tests.yml)
 
-The original notebook constructed a Zolo-style estimate from the target price and included it as an input. That leaked the answer. I replaced that workflow with an explicit allowlist of pre-estimate features and separate training, selection, calibration and test blocks.
+The original notebook constructed a Zolo-style estimate from the target price and included it as an input. That leaked the answer. The revised implementation replaces that workflow with an explicit allowlist of pre-estimate features and separate training, selection, calibration and test blocks.
 
 The current published run uses **480 synthetic demonstration records**. It verifies the software; it does not establish Ontario market accuracy. The original housing CSV was not available in the repository or recovered saved files.
 
