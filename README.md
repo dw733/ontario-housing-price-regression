@@ -1,6 +1,8 @@
 # When Should a Price Estimate Ask for Review?
 
-This project began as coursework. The current independent portfolio revision was developed with help from AI coding agents. I’m continuing to review that revision while learning and applying leakage prevention, feature selection and regression evaluation.
+This project began as coursework. The current version is an independent portfolio revision.
+
+AI assistance.
 
 [![Project checks](https://github.com/dw733/ontario-housing-price-regression/actions/workflows/tests.yml/badge.svg)](https://github.com/dw733/ontario-housing-price-regression/actions/workflows/tests.yml)
 
@@ -41,6 +43,6 @@ Real-data outputs go to an ignored results/private folder. Raw housing files are
 
 The rewritten [notebook](Ontario-Housing.ipynb) follows the same pipeline. The [historical coursework report](Original-Report.md) is explicitly superseded; its original performance and model-ranking claims are not current results.
 
-[Demo evidence](results/demo/evidence.json) · [Walkthrough](INTERVIEW_GUIDE.md). The later portfolio revision and its documentation used AI assistance.
+[Demo evidence](results/demo/evidence.json) · [Walkthrough](INTERVIEW_GUIDE.md).
 
 [Verification record](docs/VERIFICATION.md)
