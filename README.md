@@ -2,7 +2,7 @@
 
 How much can location explain on its own? Across **21,451 historical Ontario listings**, the model’s mean absolute error was $298,950 CAD versus $316,274 for the training median. That gap is small compared with the remaining error.
 
-[Download the interactive demo](https://github.com/dw733/ontario-housing-price-regression/raw/refs/heads/main/explore.html) · Open the saved HTML file in a browser.
+[**Explore asking prices**](https://dw733.github.io/applied-data-science-portfolio/housing.html) · [Download HTML](https://github.com/dw733/ontario-housing-price-regression/raw/refs/heads/main/explore.html)
 
 ![Ontario asking prices by location interactive preview](preview.png)
 
