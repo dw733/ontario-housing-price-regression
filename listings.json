@@ -1,0 +1,1414 @@
+{
+  "source": "https://api.kaggle.com/v1/datasets/download/mnabaee/ontarioproperties",
+  "sha256": "ea8cd56053d46750d12bfc346e619e9517938cd2f2e52e702af35347a4adedbb",
+  "n": 21451,
+  "cells": 862,
+  "baseline": 316274,
+  "mae": 298950,
+  "importance": [
+    0.1309676452681564,
+    0.09695746838415034
+  ],
+  "areas": [
+    {
+      "AreaName": "Downtown",
+      "n": 772,
+      "lat": 43.65,
+      "lng": -79.384,
+      "mae": 284687.404,
+      "median": 468900.0
+    },
+    {
+      "AreaName": "Mississauga",
+      "n": 682,
+      "lat": 43.591,
+      "lng": -79.643,
+      "mae": 261412.69,
+      "median": 386500.0
+    },
+    {
+      "AreaName": "Waterloo",
+      "n": 380,
+      "lat": 43.476,
+      "lng": -80.528,
+      "mae": 244532.442,
+      "median": 394900.0
+    },
+    {
+      "AreaName": "Willowdale",
+      "n": 311,
+      "lat": 43.768,
+      "lng": -79.411,
+      "mae": 446852.21,
+      "median": 457000.0
+    },
+    {
+      "AreaName": "Richmond Hill",
+      "n": 310,
+      "lat": 43.877,
+      "lng": -79.436,
+      "mae": 642073.603,
+      "median": 893500.0
+    },
+    {
+      "AreaName": "Niagara Falls",
+      "n": 308,
+      "lat": 43.09,
+      "lng": -79.098,
+      "mae": 301422.843,
+      "median": 366450.0
+    },
+    {
+      "AreaName": "Brampton",
+      "n": 302,
+      "lat": 43.718,
+      "lng": -79.755,
+      "mae": 213478.261,
+      "median": 599000.0
+    },
+    {
+      "AreaName": "Midtown Toronto",
+      "n": 265,
+      "lat": 43.688,
+      "lng": -79.396,
+      "mae": 665588.476,
+      "median": 659000.0
+    },
+    {
+      "AreaName": "Burlington",
+      "n": 246,
+      "lat": 43.371,
+      "lng": -79.802,
+      "mae": 471229.545,
+      "median": 599900.0
+    },
+    {
+      "AreaName": "Orl\u00c3\u00a9ans",
+      "n": 229,
+      "lat": 45.469,
+      "lng": -75.495,
+      "mae": 154071.124,
+      "median": 349000.0
+    },
+    {
+      "AreaName": "Huntsville",
+      "n": 224,
+      "lat": 45.332,
+      "lng": -79.217,
+      "mae": 285622.411,
+      "median": 275000.0
+    },
+    {
+      "AreaName": "Oakville",
+      "n": 217,
+      "lat": 43.468,
+      "lng": -79.69,
+      "mae": 883184.735,
+      "median": 1080000.0
+    },
+    {
+      "AreaName": "Kingston",
+      "n": 212,
+      "lat": 44.256,
+      "lng": -76.496,
+      "mae": 159830.821,
+      "median": 339900.0
+    },
+    {
+      "AreaName": "Kanata",
+      "n": 180,
+      "lat": 45.308,
+      "lng": -75.894,
+      "mae": 151620.567,
+      "median": 340000.0
+    },
+    {
+      "AreaName": "Peterborough",
+      "n": 172,
+      "lat": 44.304,
+      "lng": -78.325,
+      "mae": 220870.418,
+      "median": 322400.0
+    },
+    {
+      "AreaName": "Ottawa",
+      "n": 164,
+      "lat": 45.422,
+      "lng": -75.697,
+      "mae": 233750.07,
+      "median": 349450.0
+    },
+    {
+      "AreaName": "Belleville",
+      "n": 160,
+      "lat": 44.169,
+      "lng": -77.383,
+      "mae": 213014.429,
+      "median": 289950.0
+    },
+    {
+      "AreaName": "Windsor",
+      "n": 155,
+      "lat": 42.278,
+      "lng": -83.036,
+      "mae": 289531.494,
+      "median": 379500.0
+    },
+    {
+      "AreaName": "Erin Mills",
+      "n": 154,
+      "lat": 43.549,
+      "lng": -79.72,
+      "mae": 293123.865,
+      "median": 669000.0
+    },
+    {
+      "AreaName": "Owen Sound",
+      "n": 146,
+      "lat": 44.568,
+      "lng": -80.942,
+      "mae": 229896.846,
+      "median": 249250.0
+    },
+    {
+      "AreaName": "Mimico",
+      "n": 136,
+      "lat": 43.624,
+      "lng": -79.482,
+      "mae": 354525.015,
+      "median": 426900.0
+    },
+    {
+      "AreaName": "Walkerville",
+      "n": 136,
+      "lat": 42.314,
+      "lng": -83.016,
+      "mae": 170094.396,
+      "median": 139900.0
+    },
+    {
+      "AreaName": "Rexdale",
+      "n": 134,
+      "lat": 43.734,
+      "lng": -79.587,
+      "mae": 241305.165,
+      "median": 359000.0
+    },
+    {
+      "AreaName": "Orillia",
+      "n": 134,
+      "lat": 44.606,
+      "lng": -79.42,
+      "mae": 340569.157,
+      "median": 354900.0
+    },
+    {
+      "AreaName": "Brantford",
+      "n": 127,
+      "lat": 43.145,
+      "lng": -80.261,
+      "mae": 276032.33,
+      "median": 369900.0
+    },
+    {
+      "AreaName": "Barrie",
+      "n": 117,
+      "lat": 44.386,
+      "lng": -79.686,
+      "mae": 355010.49,
+      "median": 475000.0
+    },
+    {
+      "AreaName": "Stoney Creek",
+      "n": 115,
+      "lat": 43.208,
+      "lng": -79.743,
+      "mae": 218760.072,
+      "median": 499900.0
+    },
+    {
+      "AreaName": "Meaford",
+      "n": 115,
+      "lat": 44.606,
+      "lng": -80.594,
+      "mae": 279657.225,
+      "median": 299900.0
+    },
+    {
+      "AreaName": "Central London",
+      "n": 115,
+      "lat": 42.987,
+      "lng": -81.249,
+      "mae": 226311.57,
+      "median": 249900.0
+    },
+    {
+      "AreaName": "Gravenhurst",
+      "n": 113,
+      "lat": 44.92,
+      "lng": -79.374,
+      "mae": 378550.794,
+      "median": 309000.0
+    },
+    {
+      "AreaName": "Cornwall",
+      "n": 112,
+      "lat": 45.026,
+      "lng": -74.729,
+      "mae": 88573.651,
+      "median": 175900.0
+    },
+    {
+      "AreaName": "University",
+      "n": 111,
+      "lat": 42.306,
+      "lng": -83.054,
+      "mae": 86492.131,
+      "median": 132900.0
+    },
+    {
+      "AreaName": "Newtonbrook",
+      "n": 110,
+      "lat": 43.783,
+      "lng": -79.417,
+      "mae": 577200.433,
+      "median": 499850.0
+    },
+    {
+      "AreaName": "East Windsor",
+      "n": 109,
+      "lat": 42.316,
+      "lng": -82.985,
+      "mae": 195311.403,
+      "median": 139900.0
+    },
+    {
+      "AreaName": "Markham",
+      "n": 106,
+      "lat": 43.857,
+      "lng": -79.305,
+      "mae": 443086.221,
+      "median": 691444.0
+    },
+    {
+      "AreaName": "Fort Erie",
+      "n": 105,
+      "lat": 42.9,
+      "lng": -78.969,
+      "mae": 200198.529,
+      "median": 289997.0
+    },
+    {
+      "AreaName": "Woodbridge",
+      "n": 104,
+      "lat": 43.803,
+      "lng": -79.58,
+      "mae": 568960.936,
+      "median": 749400.0
+    },
+    {
+      "AreaName": "Niagara",
+      "n": 100,
+      "lat": 43.637,
+      "lng": -79.405,
+      "mae": 154194.037,
+      "median": 399900.0
+    },
+    {
+      "AreaName": "Collingwood",
+      "n": 99,
+      "lat": 44.496,
+      "lng": -80.218,
+      "mae": 482490.908,
+      "median": 437900.0
+    },
+    {
+      "AreaName": "Agincourt",
+      "n": 99,
+      "lat": 43.784,
+      "lng": -79.282,
+      "mae": 407870.164,
+      "median": 338000.0
+    },
+    {
+      "AreaName": "Midland",
+      "n": 98,
+      "lat": 44.747,
+      "lng": -79.884,
+      "mae": 149666.443,
+      "median": 274838.5
+    },
+    {
+      "AreaName": "New Barrhaven",
+      "n": 97,
+      "lat": 45.26,
+      "lng": -75.734,
+      "mae": 128487.418,
+      "median": 379900.0
+    },
+    {
+      "AreaName": "Guelph",
+      "n": 96,
+      "lat": 43.523,
+      "lng": -80.217,
+      "mae": 273046.976,
+      "median": 469450.0
+    },
+    {
+      "AreaName": "Vanier",
+      "n": 93,
+      "lat": 45.437,
+      "lng": -75.667,
+      "mae": 172185.155,
+      "median": 325000.0
+    },
+    {
+      "AreaName": "Bayview Village",
+      "n": 93,
+      "lat": 43.768,
+      "lng": -79.382,
+      "mae": 312498.158,
+      "median": 367000.0
+    },
+    {
+      "AreaName": "Riverside",
+      "n": 92,
+      "lat": 42.328,
+      "lng": -82.946,
+      "mae": 306168.819,
+      "median": 207200.0
+    },
+    {
+      "AreaName": "Ajax",
+      "n": 91,
+      "lat": 43.86,
+      "lng": -79.028,
+      "mae": 286788.647,
+      "median": 599900.0
+    },
+    {
+      "AreaName": "Sudbury",
+      "n": 90,
+      "lat": 46.545,
+      "lng": -80.902,
+      "mae": 257990.424,
+      "median": 274900.0
+    },
+    {
+      "AreaName": "Amherstburg",
+      "n": 85,
+      "lat": 42.104,
+      "lng": -83.105,
+      "mae": 194154.226,
+      "median": 281900.0
+    },
+    {
+      "AreaName": "The Blue Mountains",
+      "n": 83,
+      "lat": 44.511,
+      "lng": -80.32,
+      "mae": 419144.853,
+      "median": 369900.0
+    },
+    {
+      "AreaName": "Caledon",
+      "n": 83,
+      "lat": 43.847,
+      "lng": -79.874,
+      "mae": 747526.413,
+      "median": 1150000.0
+    },
+    {
+      "AreaName": "Perth",
+      "n": 82,
+      "lat": 44.896,
+      "lng": -76.249,
+      "mae": 135440.534,
+      "median": 299000.0
+    },
+    {
+      "AreaName": "Toronto",
+      "n": 81,
+      "lat": 43.735,
+      "lng": -79.383,
+      "mae": 385203.191,
+      "median": 359900.0
+    },
+    {
+      "AreaName": "Pembroke",
+      "n": 80,
+      "lat": 45.821,
+      "lng": -77.121,
+      "mae": 111202.247,
+      "median": 194900.0
+    },
+    {
+      "AreaName": "North Bay",
+      "n": 80,
+      "lat": 46.319,
+      "lng": -79.455,
+      "mae": 90209.649,
+      "median": 211200.0
+    },
+    {
+      "AreaName": "Argyle",
+      "n": 79,
+      "lat": 43.001,
+      "lng": -81.176,
+      "mae": 223329.099,
+      "median": 199900.0
+    },
+    {
+      "AreaName": "Bendale",
+      "n": 79,
+      "lat": 43.772,
+      "lng": -79.256,
+      "mae": 304991.836,
+      "median": 399800.0
+    },
+    {
+      "AreaName": "City Centre",
+      "n": 78,
+      "lat": 42.315,
+      "lng": -83.039,
+      "mae": 301023.438,
+      "median": 168900.0
+    },
+    {
+      "AreaName": "Renfrew",
+      "n": 73,
+      "lat": 45.474,
+      "lng": -76.684,
+      "mae": 97766.409,
+      "median": 218000.0
+    },
+    {
+      "AreaName": "Sandwich",
+      "n": 73,
+      "lat": 42.295,
+      "lng": -83.071,
+      "mae": 143775.609,
+      "median": 119000.0
+    },
+    {
+      "AreaName": "Newmarket",
+      "n": 72,
+      "lat": 44.056,
+      "lng": -79.46,
+      "mae": 350340.631,
+      "median": 654900.0
+    },
+    {
+      "AreaName": "Malvern",
+      "n": 72,
+      "lat": 43.805,
+      "lng": -79.225,
+      "mae": 389258.563,
+      "median": 404074.5
+    },
+    {
+      "AreaName": "Whitby",
+      "n": 71,
+      "lat": 43.9,
+      "lng": -78.936,
+      "mae": 341622.62,
+      "median": 579900.0
+    },
+    {
+      "AreaName": "Islington - City Centre West",
+      "n": 71,
+      "lat": 43.64,
+      "lng": -79.537,
+      "mae": 497294.059,
+      "median": 359900.0
+    },
+    {
+      "AreaName": "Southampton",
+      "n": 70,
+      "lat": 44.496,
+      "lng": -81.37,
+      "mae": 161471.035,
+      "median": 260950.0
+    },
+    {
+      "AreaName": "Milliken",
+      "n": 70,
+      "lat": 43.813,
+      "lng": -79.296,
+      "mae": 478957.74,
+      "median": 454450.0
+    },
+    {
+      "AreaName": "Centretown",
+      "n": 66,
+      "lat": 45.415,
+      "lng": -75.696,
+      "mae": 312572.362,
+      "median": 461500.0
+    },
+    {
+      "AreaName": "Byward Market - Parliament Hill",
+      "n": 66,
+      "lat": 45.426,
+      "lng": -75.697,
+      "mae": 288921.46,
+      "median": 317400.0
+    },
+    {
+      "AreaName": "Malton",
+      "n": 64,
+      "lat": 43.717,
+      "lng": -79.637,
+      "mae": 188773.806,
+      "median": 469950.0
+    },
+    {
+      "AreaName": "Kincardine",
+      "n": 64,
+      "lat": 44.174,
+      "lng": -81.63,
+      "mae": 198580.755,
+      "median": 326500.0
+    },
+    {
+      "AreaName": "Forest Glade",
+      "n": 63,
+      "lat": 42.308,
+      "lng": -82.918,
+      "mae": 369435.107,
+      "median": 255000.0
+    },
+    {
+      "AreaName": "Cooksville",
+      "n": 63,
+      "lat": 43.58,
+      "lng": -79.624,
+      "mae": 460006.886,
+      "median": 359000.0
+    },
+    {
+      "AreaName": "Bronte",
+      "n": 62,
+      "lat": 43.394,
+      "lng": -79.715,
+      "mae": 380749.144,
+      "median": 944450.0
+    },
+    {
+      "AreaName": "Cataraqui Westbrook",
+      "n": 62,
+      "lat": 44.266,
+      "lng": -76.591,
+      "mae": 121861.151,
+      "median": 352400.0
+    },
+    {
+      "AreaName": "South Central",
+      "n": 61,
+      "lat": 42.301,
+      "lng": -83.03,
+      "mae": 140437.033,
+      "median": 139900.0
+    },
+    {
+      "AreaName": "East Credit",
+      "n": 60,
+      "lat": 43.591,
+      "lng": -79.688,
+      "mae": 406574.026,
+      "median": 699900.0
+    },
+    {
+      "AreaName": "Hamilton",
+      "n": 60,
+      "lat": 43.189,
+      "lng": -79.81,
+      "mae": 283239.811,
+      "median": 599450.0
+    },
+    {
+      "AreaName": "Glen Cairn",
+      "n": 60,
+      "lat": 42.962,
+      "lng": -81.206,
+      "mae": 173781.279,
+      "median": 147400.0
+    },
+    {
+      "AreaName": "Central Hamilton",
+      "n": 59,
+      "lat": 43.258,
+      "lng": -79.862,
+      "mae": 320976.848,
+      "median": 359000.0
+    },
+    {
+      "AreaName": "Woburn",
+      "n": 59,
+      "lat": 43.776,
+      "lng": -79.247,
+      "mae": 320632.251,
+      "median": 388888.0
+    },
+    {
+      "AreaName": "Petawawa",
+      "n": 59,
+      "lat": 45.89,
+      "lng": -77.273,
+      "mae": 74120.39,
+      "median": 249900.0
+    },
+    {
+      "AreaName": "Cataraqui North",
+      "n": 59,
+      "lat": 44.264,
+      "lng": -76.55,
+      "mae": 156295.907,
+      "median": 403760.0
+    },
+    {
+      "AreaName": "Jane and Finch",
+      "n": 58,
+      "lat": 43.748,
+      "lng": -79.514,
+      "mae": 289215.642,
+      "median": 343900.0
+    },
+    {
+      "AreaName": "Oakridge",
+      "n": 58,
+      "lat": 42.976,
+      "lng": -81.312,
+      "mae": 223071.591,
+      "median": 379450.0
+    },
+    {
+      "AreaName": "White Oaks",
+      "n": 58,
+      "lat": 42.934,
+      "lng": -81.23,
+      "mae": 144593.638,
+      "median": 130944.0
+    },
+    {
+      "AreaName": "Downsview",
+      "n": 57,
+      "lat": 43.727,
+      "lng": -79.488,
+      "mae": 233076.558,
+      "median": 495999.0
+    },
+    {
+      "AreaName": "Cambridge",
+      "n": 57,
+      "lat": 43.36,
+      "lng": -80.316,
+      "mae": 313026.248,
+      "median": 459900.0
+    },
+    {
+      "AreaName": "Westmount",
+      "n": 57,
+      "lat": 42.953,
+      "lng": -81.287,
+      "mae": 285283.255,
+      "median": 409750.0
+    },
+    {
+      "AreaName": "Lakeview",
+      "n": 57,
+      "lat": 43.597,
+      "lng": -79.55,
+      "mae": 461943.939,
+      "median": 529990.0
+    },
+    {
+      "AreaName": "Hamilton Road",
+      "n": 56,
+      "lat": 42.978,
+      "lng": -81.198,
+      "mae": 157331.309,
+      "median": 180450.0
+    },
+    {
+      "AreaName": "East Riverside",
+      "n": 56,
+      "lat": 42.327,
+      "lng": -82.906,
+      "mae": 126651.845,
+      "median": 313950.0
+    },
+    {
+      "AreaName": "Stittsville",
+      "n": 56,
+      "lat": 45.268,
+      "lng": -75.92,
+      "mae": 225884.36,
+      "median": 422000.0
+    },
+    {
+      "AreaName": "Roseland",
+      "n": 54,
+      "lat": 42.247,
+      "lng": -82.999,
+      "mae": 121637.192,
+      "median": 299900.0
+    },
+    {
+      "AreaName": "Pickering",
+      "n": 54,
+      "lat": 43.838,
+      "lng": -79.09,
+      "mae": 568799.06,
+      "median": 714950.0
+    },
+    {
+      "AreaName": "Ancaster",
+      "n": 53,
+      "lat": 43.216,
+      "lng": -79.973,
+      "mae": 542990.567,
+      "median": 729500.0
+    },
+    {
+      "AreaName": "Carling",
+      "n": 51,
+      "lat": 43.006,
+      "lng": -81.23,
+      "mae": 219225.175,
+      "median": 184900.0
+    },
+    {
+      "AreaName": "Fontainbleu",
+      "n": 50,
+      "lat": 42.303,
+      "lng": -82.967,
+      "mae": 88172.248,
+      "median": 159900.0
+    },
+    {
+      "AreaName": "West Oakville",
+      "n": 50,
+      "lat": 43.42,
+      "lng": -79.704,
+      "mae": 498435.135,
+      "median": 1013750.0
+    },
+    {
+      "AreaName": "Thornhill",
+      "n": 50,
+      "lat": 43.812,
+      "lng": -79.421,
+      "mae": 636160.765,
+      "median": 449337.0
+    },
+    {
+      "AreaName": "Meadowvale Village",
+      "n": 49,
+      "lat": 43.632,
+      "lng": -79.724,
+      "mae": 501181.588,
+      "median": 774900.0
+    },
+    {
+      "AreaName": "West London",
+      "n": 48,
+      "lat": 42.986,
+      "lng": -81.272,
+      "mae": 90312.691,
+      "median": 264900.0
+    },
+    {
+      "AreaName": "Hyde Park",
+      "n": 48,
+      "lat": 43.001,
+      "lng": -81.326,
+      "mae": 160268.221,
+      "median": 354450.0
+    },
+    {
+      "AreaName": "West Oak Trails",
+      "n": 47,
+      "lat": 43.444,
+      "lng": -79.751,
+      "mae": 353075.34,
+      "median": 839886.0
+    },
+    {
+      "AreaName": "Bancroft",
+      "n": 46,
+      "lat": 45.056,
+      "lng": -77.86,
+      "mae": 128804.862,
+      "median": 225000.0
+    },
+    {
+      "AreaName": "Bracebridge",
+      "n": 46,
+      "lat": 45.04,
+      "lng": -79.308,
+      "mae": 254274.261,
+      "median": 331500.0
+    },
+    {
+      "AreaName": "Eganville",
+      "n": 46,
+      "lat": 45.54,
+      "lng": -77.1,
+      "mae": 114479.84,
+      "median": 159450.0
+    },
+    {
+      "AreaName": "Greely",
+      "n": 46,
+      "lat": 45.252,
+      "lng": -75.572,
+      "mae": 259273.278,
+      "median": 599450.0
+    },
+    {
+      "AreaName": "Dundas",
+      "n": 46,
+      "lat": 43.266,
+      "lng": -79.97,
+      "mae": 437635.801,
+      "median": 622400.0
+    },
+    {
+      "AreaName": "Port Dover",
+      "n": 45,
+      "lat": 42.788,
+      "lng": -80.2,
+      "mae": 230510.095,
+      "median": 385000.0
+    },
+    {
+      "AreaName": "Rockcliffe - Manor Park",
+      "n": 44,
+      "lat": 45.445,
+      "lng": -75.648,
+      "mae": 194024.885,
+      "median": 247000.0
+    },
+    {
+      "AreaName": "Henry Farm",
+      "n": 44,
+      "lat": 43.775,
+      "lng": -79.345,
+      "mae": 308912.139,
+      "median": 358500.0
+    },
+    {
+      "AreaName": "West Hill",
+      "n": 44,
+      "lat": 43.767,
+      "lng": -79.188,
+      "mae": 361953.078,
+      "median": 583500.0
+    },
+    {
+      "AreaName": "Smiths Falls",
+      "n": 43,
+      "lat": 44.9,
+      "lng": -76.022,
+      "mae": 176760.276,
+      "median": 214900.0
+    },
+    {
+      "AreaName": "Carp",
+      "n": 43,
+      "lat": 45.295,
+      "lng": -76.023,
+      "mae": 234068.933,
+      "median": 496400.0
+    },
+    {
+      "AreaName": "Greenbelt",
+      "n": 43,
+      "lat": 45.319,
+      "lng": -75.611,
+      "mae": 194045.699,
+      "median": 449900.0
+    },
+    {
+      "AreaName": "Leslieville",
+      "n": 42,
+      "lat": 43.667,
+      "lng": -79.331,
+      "mae": 420933.372,
+      "median": 813900.0
+    },
+    {
+      "AreaName": "Halton Hills",
+      "n": 42,
+      "lat": 43.647,
+      "lng": -79.91,
+      "mae": 437604.973,
+      "median": 687450.0
+    },
+    {
+      "AreaName": "Flamborough",
+      "n": 42,
+      "lat": 43.345,
+      "lng": -80.048,
+      "mae": 568366.178,
+      "median": 704900.0
+    },
+    {
+      "AreaName": "Thorold",
+      "n": 42,
+      "lat": 43.113,
+      "lng": -79.208,
+      "mae": 444462.336,
+      "median": 367050.0
+    },
+    {
+      "AreaName": "Huron Heights",
+      "n": 41,
+      "lat": 43.024,
+      "lng": -81.218,
+      "mae": 136871.279,
+      "median": 239900.0
+    },
+    {
+      "AreaName": "Bruce Mines",
+      "n": 41,
+      "lat": 46.301,
+      "lng": -83.793,
+      "mae": 117253.818,
+      "median": 159500.0
+    },
+    {
+      "AreaName": "Masonville",
+      "n": 41,
+      "lat": 43.02,
+      "lng": -81.276,
+      "mae": 227670.687,
+      "median": 296000.0
+    },
+    {
+      "AreaName": "South Cameron",
+      "n": 40,
+      "lat": 42.281,
+      "lng": -83.038,
+      "mae": 245395.374,
+      "median": 334450.0
+    },
+    {
+      "AreaName": "Beechwood",
+      "n": 40,
+      "lat": 43.459,
+      "lng": -80.555,
+      "mae": 210791.903,
+      "median": 326200.0
+    },
+    {
+      "AreaName": "Napanee",
+      "n": 40,
+      "lat": 44.242,
+      "lng": -76.953,
+      "mae": 139898.714,
+      "median": 244900.0
+    },
+    {
+      "AreaName": "Southcrest",
+      "n": 40,
+      "lat": 42.96,
+      "lng": -81.272,
+      "mae": 148734.269,
+      "median": 186900.0
+    },
+    {
+      "AreaName": "Centreville Chicopee",
+      "n": 39,
+      "lat": 43.429,
+      "lng": -80.425,
+      "mae": 170504.423,
+      "median": 249000.0
+    },
+    {
+      "AreaName": "Swansea",
+      "n": 39,
+      "lat": 43.636,
+      "lng": -79.471,
+      "mae": 658170.94,
+      "median": 444900.0
+    },
+    {
+      "AreaName": "Waterdown",
+      "n": 39,
+      "lat": 43.333,
+      "lng": -79.897,
+      "mae": 255753.11,
+      "median": 549000.0
+    },
+    {
+      "AreaName": "Lindsay",
+      "n": 39,
+      "lat": 44.358,
+      "lng": -78.741,
+      "mae": 205845.014,
+      "median": 339900.0
+    },
+    {
+      "AreaName": "Highland",
+      "n": 39,
+      "lat": 42.954,
+      "lng": -81.254,
+      "mae": 184033.918,
+      "median": 289900.0
+    },
+    {
+      "AreaName": "Sunningdale",
+      "n": 39,
+      "lat": 43.028,
+      "lng": -81.294,
+      "mae": 231103.658,
+      "median": 459900.0
+    },
+    {
+      "AreaName": "Milton",
+      "n": 39,
+      "lat": 43.522,
+      "lng": -79.857,
+      "mae": 287696.914,
+      "median": 644900.0
+    },
+    {
+      "AreaName": "Bowmanville",
+      "n": 38,
+      "lat": 43.908,
+      "lng": -78.696,
+      "mae": 418272.348,
+      "median": 479450.0
+    },
+    {
+      "AreaName": "York University Heights",
+      "n": 38,
+      "lat": 43.765,
+      "lng": -79.493,
+      "mae": 304801.224,
+      "median": 484900.0
+    },
+    {
+      "AreaName": "Industrial Park",
+      "n": 37,
+      "lat": 45.41,
+      "lng": -75.627,
+      "mae": 238893.567,
+      "median": 325900.0
+    },
+    {
+      "AreaName": "London",
+      "n": 37,
+      "lat": 42.987,
+      "lng": -81.243,
+      "mae": 439038.793,
+      "median": 524900.0
+    },
+    {
+      "AreaName": "Trenton",
+      "n": 37,
+      "lat": 44.106,
+      "lng": -77.591,
+      "mae": 185557.482,
+      "median": 219900.0
+    },
+    {
+      "AreaName": "Little Portugal",
+      "n": 36,
+      "lat": 43.642,
+      "lng": -79.425,
+      "mae": 223188.603,
+      "median": 334000.0
+    },
+    {
+      "AreaName": "Ledbury - Heron Gate - Ridgemont - Elmwood",
+      "n": 36,
+      "lat": 45.374,
+      "lng": -75.653,
+      "mae": 174770.68,
+      "median": 214450.0
+    },
+    {
+      "AreaName": "Port Colborne",
+      "n": 36,
+      "lat": 42.886,
+      "lng": -79.252,
+      "mae": 139995.911,
+      "median": 222400.0
+    },
+    {
+      "AreaName": "Uxbridge",
+      "n": 36,
+      "lat": 44.111,
+      "lng": -79.125,
+      "mae": 505872.041,
+      "median": 599500.0
+    },
+    {
+      "AreaName": "Fox Hollow",
+      "n": 36,
+      "lat": 43.019,
+      "lng": -81.322,
+      "mae": 176593.91,
+      "median": 397950.0
+    },
+    {
+      "AreaName": "Aldershot",
+      "n": 35,
+      "lat": 43.315,
+      "lng": -79.84,
+      "mae": 565753.648,
+      "median": 719000.0
+    },
+    {
+      "AreaName": "Dorset Park",
+      "n": 35,
+      "lat": 43.756,
+      "lng": -79.28,
+      "mae": 281548.627,
+      "median": 229000.0
+    },
+    {
+      "AreaName": "Manotick",
+      "n": 35,
+      "lat": 45.205,
+      "lng": -75.641,
+      "mae": 351414.789,
+      "median": 575000.0
+    },
+    {
+      "AreaName": "South London",
+      "n": 35,
+      "lat": 42.969,
+      "lng": -81.239,
+      "mae": 117637.015,
+      "median": 227900.0
+    },
+    {
+      "AreaName": "Rouge",
+      "n": 35,
+      "lat": 43.804,
+      "lng": -79.177,
+      "mae": 369179.9,
+      "median": 600000.0
+    },
+    {
+      "AreaName": "Port Elgin",
+      "n": 35,
+      "lat": 44.442,
+      "lng": -81.397,
+      "mae": 174009.457,
+      "median": 329900.0
+    },
+    {
+      "AreaName": "Paisley",
+      "n": 34,
+      "lat": 44.304,
+      "lng": -81.272,
+      "mae": 119796.869,
+      "median": 186350.0
+    },
+    {
+      "AreaName": "East London",
+      "n": 34,
+      "lat": 42.994,
+      "lng": -81.213,
+      "mae": 113677.547,
+      "median": 203200.0
+    },
+    {
+      "AreaName": "Medway",
+      "n": 33,
+      "lat": 43.001,
+      "lng": -81.307,
+      "mae": 280712.087,
+      "median": 244900.0
+    },
+    {
+      "AreaName": "Espanola",
+      "n": 33,
+      "lat": 46.256,
+      "lng": -81.771,
+      "mae": 101993.192,
+      "median": 199500.0
+    },
+    {
+      "AreaName": "LaSalle",
+      "n": 33,
+      "lat": 42.236,
+      "lng": -83.033,
+      "mae": 203832.092,
+      "median": 539900.0
+    },
+    {
+      "AreaName": "Old East York",
+      "n": 33,
+      "lat": 43.694,
+      "lng": -79.307,
+      "mae": 343825.355,
+      "median": 415000.0
+    },
+    {
+      "AreaName": "Cobden",
+      "n": 32,
+      "lat": 45.627,
+      "lng": -76.882,
+      "mae": 350326.426,
+      "median": 265000.0
+    },
+    {
+      "AreaName": "Bayview Glen",
+      "n": 32,
+      "lat": 43.847,
+      "lng": -79.428,
+      "mae": 234687.79,
+      "median": 329000.0
+    },
+    {
+      "AreaName": "Central Oshawa",
+      "n": 32,
+      "lat": 43.891,
+      "lng": -78.855,
+      "mae": 295317.533,
+      "median": 399900.0
+    },
+    {
+      "AreaName": "Don Valley Village",
+      "n": 32,
+      "lat": 43.79,
+      "lng": -79.356,
+      "mae": 234052.715,
+      "median": 514900.0
+    },
+    {
+      "AreaName": "South Windsor",
+      "n": 32,
+      "lat": 42.263,
+      "lng": -83.011,
+      "mae": 120028.755,
+      "median": 269900.0
+    },
+    {
+      "AreaName": "Byron",
+      "n": 31,
+      "lat": 42.947,
+      "lng": -81.33,
+      "mae": 227262.242,
+      "median": 384000.0
+    },
+    {
+      "AreaName": "Barrhaven West - Old Barrhaven",
+      "n": 31,
+      "lat": 45.272,
+      "lng": -75.759,
+      "mae": 85796.626,
+      "median": 309000.0
+    },
+    {
+      "AreaName": "Blossom Park - Blossom Park West - Sawmill Creek/ Timbermill",
+      "n": 31,
+      "lat": 45.349,
+      "lng": -75.629,
+      "mae": 189193.391,
+      "median": 394900.0
+    },
+    {
+      "AreaName": "Cumberland - Estates",
+      "n": 31,
+      "lat": 45.512,
+      "lng": -75.405,
+      "mae": 480117.945,
+      "median": 598900.0
+    },
+    {
+      "AreaName": "Sarnia",
+      "n": 31,
+      "lat": 42.984,
+      "lng": -82.371,
+      "mae": 111242.679,
+      "median": 224900.0
+    },
+    {
+      "AreaName": "Uplands",
+      "n": 31,
+      "lat": 43.04,
+      "lng": -81.27,
+      "mae": 140163.988,
+      "median": 424900.0
+    },
+    {
+      "AreaName": "Glen Abbey",
+      "n": 31,
+      "lat": 43.436,
+      "lng": -79.734,
+      "mae": 449883.671,
+      "median": 972000.0
+    },
+    {
+      "AreaName": "Whitehaven - Queensway Terrace North",
+      "n": 31,
+      "lat": 45.356,
+      "lng": -75.792,
+      "mae": 150400.927,
+      "median": 350000.0
+    },
+    {
+      "AreaName": "Tobermory",
+      "n": 31,
+      "lat": 45.187,
+      "lng": -81.631,
+      "mae": 157566.534,
+      "median": 275000.0
+    },
+    {
+      "AreaName": "Whitchurch-Stouffville",
+      "n": 31,
+      "lat": 43.976,
+      "lng": -79.259,
+      "mae": 433774.718,
+      "median": 849900.0
+    },
+    {
+      "AreaName": "The Beach",
+      "n": 31,
+      "lat": 43.671,
+      "lng": -79.302,
+      "mae": 628570.882,
+      "median": 849000.0
+    },
+    {
+      "AreaName": "North London",
+      "n": 30,
+      "lat": 43.005,
+      "lng": -81.249,
+      "mae": 188290.327,
+      "median": 414900.0
+    },
+    {
+      "AreaName": "Maple",
+      "n": 30,
+      "lat": 43.859,
+      "lng": -79.523,
+      "mae": 596596.526,
+      "median": 819444.0
+    },
+    {
+      "AreaName": "Humber Summit",
+      "n": 30,
+      "lat": 43.754,
+      "lng": -79.568,
+      "mae": 429451.488,
+      "median": 549450.0
+    },
+    {
+      "AreaName": "South Walkerville",
+      "n": 30,
+      "lat": 42.298,
+      "lng": -83.004,
+      "mae": 81375.888,
+      "median": 189450.0
+    }
+  ]
+}

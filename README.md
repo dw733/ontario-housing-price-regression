@@ -1,14 +1,22 @@
-# When Should a Price Estimate Ask for Review?
+# Ontario asking prices by location
 
-I started this project in class and continued developing it for my portfolio.
+How much can location explain on its own? Across **21,451 historical Ontario listings**, the model’s mean absolute error was $298,950 CAD versus $316,274 for the training median. That gap is small compared with the remaining error.
 
-I used AI assistance when I ran into problems or gaps in my knowledge.
+[Download the interactive demo](https://github.com/dw733/ontario-housing-price-regression/raw/refs/heads/main/explore.html) · Open the saved HTML file in a browser.
+
+![Ontario asking prices by location interactive preview](preview.png)
+
+The [July 2016 source](https://www.kaggle.com/datasets/mnabaee/ontarioproperties) records asking prices. The [Canadian Urban Data Catalogue](https://data.urbandatacentre.ca/dataset/house-sales-in-ontario) lists CC0. There are no confirmed sale prices or property types. Run `python listings.py` to download the archive or supply its ZIP path. [Area results](listings.json) exclude addresses and show only labels with 30+ records.
+
+I restricted prices to $50,000–$5 million, kept complete records within the geographic bounds in the script and deduplicated on area, coordinates and price. A random forest fits log prices using coordinates only. Five folds hold out entire 0.1-degree cells. Nearby cells can still be similar. Coordinate permutation scores measure changes in log error.
+
+## Earlier coursework and synthetic pipeline
 
 [![Project checks](https://github.com/dw733/ontario-housing-price-regression/actions/workflows/tests.yml/badge.svg)](https://github.com/dw733/ontario-housing-price-regression/actions/workflows/tests.yml)
 
 The original notebook constructed a Zolo-style estimate from the target price and included it as an input. That leaked the answer. The revised implementation replaces that workflow with an explicit allowlist of pre-estimate features and separate training, selection, calibration and test blocks.
 
-The current published run uses **480 synthetic demonstration records**. It verifies the software; it does not establish Ontario market accuracy. The original housing CSV was not available in the repository or recovered saved files.
+The separate pipeline demonstration uses **480 synthetic demonstration records**. It verifies the software; it does not establish Ontario market accuracy. The original housing CSV was not available in the repository or recovered saved files.
 
 ## Try the estimate review report
 
@@ -46,3 +54,5 @@ The rewritten [notebook](Ontario-Housing.ipynb) follows the same pipeline. The [
 [Demo evidence](results/demo/evidence.json) · [Walkthrough](INTERVIEW_GUIDE.md).
 
 [Verification record](docs/VERIFICATION.md)
+
+Coursework with a personal extension. AI assistance used for development and documentation.
